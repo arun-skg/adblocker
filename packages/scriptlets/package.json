@@ -1,0 +1,12 @@
+{
+  "name": "@enterprise-adblocker/scriptlets",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.260"
+  }
+}

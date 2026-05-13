@@ -1,0 +1,16 @@
+{
+  "name": "@enterprise-adblocker/rule-parser",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "dependencies": {
+    "@enterprise-adblocker/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsc"
+  }
+}
